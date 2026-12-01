@@ -1,0 +1,10 @@
+# Секреты: в репозиторий не попадают ни ключ, ни его фрагменты.
+.credentials.yaml
+*.credentials.yaml
+.env
+.env.*
+*.key
+*.pem
+*.secret
+secrets*
+node_modules/
